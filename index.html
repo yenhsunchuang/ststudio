@@ -71,7 +71,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 
@@ -83,6 +83,7 @@
     <li><a href="#products">產品</a></li>
     <li><a href="projects.html">過去實績</a></li>
     <li><a href="awards.html">競賽榮譽</a></li>
+    <li><a href="insights.html">技術分享</a></li>
     <li><a href="team.html">團隊夥伴</a></li>
     <li class="nav-mobile-cta"><a href="#contact" class="nav-cta-mobile">聯絡我們</a></li>
     <li class="nav-mobile-close"><a href="javascript:void(0)" onclick="toggleMenu()" class="nav-close-btn">✕ 關閉</a></li>
@@ -121,7 +122,7 @@
       <div class="stat-label">政府合作計畫</div>
     </div>
     <div class="stat-card">
-      <div class="stat-number">4</div>
+      <div class="stat-number">5</div>
       <div class="stat-label">核心 AI 產品</div>
     </div>
     <div class="stat-card">
@@ -184,54 +185,37 @@
 
   <div class="products-layout">
 
-    <!-- 左欄：6 張產品卡 -->
+    <!-- 左欄：產品卡 -->
     <div class="products-grid">
       <div class="product-card reveal" onclick="selectProduct(0)">
-        <div class="product-icon">🦯</div>
-        <div class="product-name">智慧視覺輔助設備</div>
-        <div class="product-desc">
-          智慧輔助導航系統，結合環境感知與 AI 判斷，提供使用者安全、直觀的行動輔助體驗，實現人機無縫互動。
-        </div>
-        <div class="product-tag">智慧輔助</div>
+        <div class="product-icon">📚</div>
+        <div class="product-name">企業專屬 AI 知識庫系統</div>
+        <div class="product-desc">上傳企業文件即可自動解析建立知識庫，AI 依文件內容回答並標示引用來源、可對照原文；支援知識庫分群與權限管理，讓內部知識隨問隨答。</div>
+        <div class="product-tag">知識管理</div>
       </div>
       <div class="product-card reveal" onclick="selectProduct(1)">
-        <div class="product-icon">🌿</div>
-        <div class="product-name">環境內隱知識分享系統</div>
-        <div class="product-desc">萃取環境領域專家的隱性知識，透過 AI 結構化轉化與知識圖譜建構，實現跨組織的專業知識傳承與共享。
-        </div>
-        <div class="product-tag">環境科技</div>
+        <div class="product-icon">💼</div>
+        <div class="product-name">AI Agent CRM</div>
+        <div class="product-desc">專為業務團隊設計，貼上拜訪紀錄或 LINE 訊息即由 AI 整理重點、帶入案件欄位；自動追蹤案件進度與資料完整度，提供選型推薦並串接專家審核。</div>
+        <div class="product-tag">業務智慧</div>
       </div>
       <div class="product-card reveal" onclick="selectProduct(2)">
-        <div class="product-icon">🎓</div>
-        <div class="product-name">AI影像智慧學習系統</div>
-        <div class="product-desc">
-          AI 驅動的企業內部教育訓練平台，透過對話式互動與影片結合，讓員工以沉浸式情境學習提升培訓效率。
-        </div>
-        <div class="product-tag">企業培訓</div>
+        <div class="product-icon">🏢</div>
+        <div class="product-name">AI 全能辦公室</div>
+        <div class="product-desc">部門級 AI 協作平台，整合專案對話、知識庫、客戶名單與範本；可建立、審核並部署部門 Skills，將對話經驗彙整回知識庫，並透過 MCP 串接外部 AI 助理。</div>
+        <div class="product-tag">AI 協作平台</div>
       </div>
       <div class="product-card reveal" onclick="selectProduct(3)">
-        <div class="product-icon">⚙️</div>
-        <div class="product-name">跨品牌之資料整合採集系統</div>
-        <div class="product-desc">
-          跨品牌IoT整合資料採集系統，透過邊緣運算整合現場資料並上傳雲端，實現即時遠端監控與預測性維護。
-        </div>
-        <div class="product-tag">工業物聯網</div>
+        <div class="product-icon">🗺️</div>
+        <div class="product-name">環管稽查 AI 助理</div>
+        <div class="product-desc">環境執法 AI 助理，以自然語言查詢指定地點周邊事業的列管狀態，結合地圖即時圈選範圍、河川測站污染程度與事業點位，協助稽查人員快速鎖定查核對象。</div>
+        <div class="product-tag">環境執法</div>
       </div>
       <div class="product-card reveal" onclick="selectProduct(4)">
-        <div class="product-icon">📊</div>
-        <div class="product-name">企業數據決策平台</div>
-        <div class="product-desc">
-          整合企業內外部多元數據來源，結合 AI 分析與視覺化儀表板，協助管理層即時掌握關鍵指標，驅動精準決策。
-        </div>
-        <div class="product-tag">數據智慧</div>
-      </div>
-      <div class="product-card reveal" onclick="selectProduct(5)">
-        <div class="product-icon">🌱</div>
-        <div class="product-name">環境智慧專家策略研擬系統</div>
-        <div class="product-desc">
-          環境領域 AI 知識管理平台，整合生成式 AI、關鍵字萃取與知識本體架構，協助政府與企業快速獲取精準決策建議。
-        </div>
-        <div class="product-tag">知識管理</div>
+        <div class="product-icon">💧</div>
+        <div class="product-name">自來水延管工程管理智慧化平台</div>
+        <div class="product-desc">串接區處作業、總處審查與水利署評比的完整流程，即時掌握全國延管案件進度、受益戶數與每戶成本，並自動標示超出成本或前置作業未完成的案件。</div>
+        <div class="product-tag">數位治理</div>
       </div>
     </div>
 
@@ -239,31 +223,64 @@
     <div class="products-right-col">
     <div class="products-marquee-wrap" id="products-marquee">
       <div class="products-marquee-track">
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">環境智慧專家策略研擬系統</div><img src="跑馬燈_AI智慧引導.png" alt="專家策略建議" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">跨品牌之資料整合採集系統</div><img src="跑馬燈_SCADA.png" alt="SCADA" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">AI影像智慧教育系統</div><img src="跑馬燈_AIvideo智慧教育.png" alt="AIvideo智慧學習系統" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">企業數據管理系統</div><img src="跑馬燈_企業數據管理系統.png" alt="企業數據管理系統" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">智慧視覺輔助設備</div><img src="跑馬燈_AICane.png" alt="AI Cane" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">環境內隱知識分享系統</div><img src="跑馬燈_知識網絡.png" alt="知識網絡" onclick="openLightbox(this.src)"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(0)"><div class="products-marquee-slide-label">企業專屬 AI 知識庫系統</div><img src="智賦_產品1-1.png" alt="企業專屬 AI 知識庫系統"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(1)"><div class="products-marquee-slide-label">AI Agent CRM</div><img src="宣傳2-1.png" alt="AI Agent CRM"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(2)"><div class="products-marquee-slide-label">AI 全能辦公室</div><img src="宣傳3-1.png" alt="AI 全能辦公室"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(3)"><div class="products-marquee-slide-label">環管稽查 AI 助理</div><img src="產品_環管稽查助理.jpg" alt="環管稽查 AI 助理"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(4)"><div class="products-marquee-slide-label">自來水延管工程管理智慧化平台</div><img src="產品_延管工程管理平台.png" alt="自來水延管工程管理智慧化平台"></div>
         <!-- 複製讓滾動無縫 -->
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">環境智慧專家策略研擬系統</div><img src="跑馬燈_AI智慧引導.png" alt="AI智慧引導" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">跨品牌之資料整合採集系統</div><img src="跑馬燈_SCADA.png" alt="SCADA" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">AI影像智慧教育系統</div><img src="跑馬燈_AIvideo智慧教育.png" alt="AIvideo智慧教育系統" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">企業數據管理系統</div><img src="跑馬燈_企業數據管理系統.png" alt="企業數據管理系統" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">智慧視覺輔助設備</div><img src="跑馬燈_AICane.png" alt="AICane" onclick="openLightbox(this.src)"></div>
-        <div class="products-marquee-slide"><div class="products-marquee-slide-label">環境內隱知識分享系統</div><img src="跑馬燈_知識網絡.png" alt="知識網絡" onclick="openLightbox(this.src)"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(0)"><div class="products-marquee-slide-label">企業專屬 AI 知識庫系統</div><img src="智賦_產品1-1.png" alt="企業專屬 AI 知識庫系統"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(1)"><div class="products-marquee-slide-label">AI Agent CRM</div><img src="宣傳2-1.png" alt="AI Agent CRM"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(2)"><div class="products-marquee-slide-label">AI 全能辦公室</div><img src="宣傳3-1.png" alt="AI 全能辦公室"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(3)"><div class="products-marquee-slide-label">環管稽查 AI 助理</div><img src="產品_環管稽查助理.jpg" alt="環管稽查 AI 助理"></div>
+        <div class="products-marquee-slide" onclick="selectProduct(4)"><div class="products-marquee-slide-label">自來水延管工程管理智慧化平台</div><img src="產品_延管工程管理平台.png" alt="自來水延管工程管理智慧化平台"></div>
       </div>
     </div>
     <div class="product-detail-panel" id="product-detail">
       <button class="product-detail-back" onclick="clearProductSelection()">✕ 返回</button>
-      <img id="product-detail-img" src="" alt="" onclick="openLightbox(this.src)">
+      <div class="product-detail-stage">
+        <img id="product-detail-img" src="" alt="" onclick="openLightbox(this.src)">
+        <button class="product-gallery-nav prev" onclick="stepGallery(-1)" aria-label="上一張">‹</button>
+        <button class="product-gallery-nav next" onclick="stepGallery(1)" aria-label="下一張">›</button>
+        <div class="product-gallery-count" id="product-gallery-count"></div>
+      </div>
       <div class="product-detail-info">
         <div class="product-detail-name" id="product-detail-name"></div>
         <div class="product-detail-desc" id="product-detail-desc"></div>
+        <a class="product-detail-article" id="product-detail-article" href="#"></a>
       </div>
     </div>
     </div>
 
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section id="latest-insights">
+  <div class="section-label">Insights</div>
+  <h2 class="section-title">最新分享</h2>
+  <div class="latest-insights-grid">
+    <a class="latest-insight reveal" href="insights.html#ai-knowledge-base">
+      <div class="insight-tags"><span>AI 知識庫</span><span>智慧問答</span></div>
+      <div class="latest-insight-title">問一句，找到答案。點一下，查到依據。</div>
+      <p>SOP、技術手冊、新人教材散在各處？用日常語言提問，AI 從公司文件整理重點並附上引用來源，點開即可核對原文。</p>
+      <span class="latest-insight-more">閱讀 →</span>
+    </a>
+    <a class="latest-insight reveal" href="insights.html#ai-agent-crm">
+      <div class="insight-tags"><span>AI Agent CRM</span><span>業務流程</span></div>
+      <div class="latest-insight-title">少翻訊息，快一步跟進</div>
+      <p>拜訪紀錄、LINE 訊息與產品規格散落各處？AI Agent CRM 把 AI 助理、待辦與案件管理放進同一套系統，從拜訪整理一路跟進到結案。</p>
+      <span class="latest-insight-more">閱讀 →</span>
+    </a>
+    <a class="latest-insight reveal" href="insights.html#ai-office-experience">
+      <div class="insight-tags"><span>AI 全能辦公室</span><span>經驗傳承</span></div>
+      <div class="latest-insight-title">專案結案了，經驗還在上班</div>
+      <p>把專案討論整理成可審核的紀錄、納入知識庫，部門 SOP 設成 AI Skills。換人接手，也查得到當時為什麼這樣判斷。</p>
+      <span class="latest-insight-more">閱讀 →</span>
+    </a>
+  </div>
+  <div style="margin-top:2rem;">
+    <a href="insights.html" class="btn-outline">看更多分享 →</a>
   </div>
 </section>
 
@@ -373,17 +390,38 @@
     document.getElementById('lightbox').classList.remove('open');
     document.body.style.overflow = '';
   }
-  document.addEventListener('keydown', e => { if(e.key === 'Escape') { closeLightbox(); clearProductSelection(); } });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeLightbox(); clearProductSelection(); }
+    if (currentProduct >= 0 && document.getElementById('product-detail').classList.contains('active')) {
+      if (e.key === 'ArrowLeft') stepGallery(-1);
+      if (e.key === 'ArrowRight') stepGallery(1);
+    }
+  });
 
   // Product interactive selection
   const productData = [
-    { img: '跑馬燈_AICane.png', name: '智慧視覺輔助設備', desc: '智慧輔助導航系統，結合環境感知與 AI 判斷，提供使用者安全、直觀的行動輔助體驗，實現人機無縫互動。' },
-    { img: '跑馬燈_知識網絡.png', name: '環境內隱知識分享系統', desc: '萃取環境領域專家的隱性知識，透過 AI 結構化轉化與知識圖譜建構，實現跨組織的專業知識傳承與共享。' },
-    { img: '跑馬燈_AIvideo智慧教育.png', name: 'AI影像智慧學習系統', desc: 'AI 驅動的企業內部教育訓練平台，透過對話式互動與影片結合，讓員工以沉浸式情境學習提升培訓效率。' },
-    { img: '跑馬燈_SCADA.png', name: '跨品牌之資料整合採集系統', desc: '跨品牌 IoT 整合資料採集系統，透過邊緣運算整合現場資料並上傳雲端，實現即時遠端監控與預測性維護。' },
-    { img: '跑馬燈_企業數據管理系統.png', name: '企業數據決策平台', desc: '整合企業內外部多元數據來源，結合 AI 分析與視覺化儀表板，協助管理層即時掌握關鍵指標，驅動精準決策。' },
-    { img: '跑馬燈_AI智慧引導.png', name: '環境智慧專家策略研擬系統', desc: '環境領域 AI 知識管理平台，整合生成式 AI、關鍵字萃取與知識本體架構，協助政府與企業快速獲取精準決策建議。' },
+    { imgs: ['智賦_產品1-1.png', '智賦_產品1-2.png', '智賦_產品1-3.png'], name: '企業專屬 AI 知識庫系統', article: { title: '問一句，找到答案。點一下，查到依據。', href: 'insights.html#ai-knowledge-base' }, desc: '上傳企業文件即可自動解析建立知識庫，AI 依文件內容回答並標示引用來源、可對照原文；支援知識庫分群與權限管理，讓內部知識隨問隨答。' },
+    { imgs: ['宣傳2-1.png', '宣傳2-2.png', '宣傳2-3.png'], name: 'AI Agent CRM', article: { title: '少翻訊息，快一步跟進', href: 'insights.html#ai-agent-crm' }, desc: '專為業務團隊設計，貼上拜訪紀錄或 LINE 訊息即由 AI 整理重點、帶入案件欄位；自動追蹤案件進度與資料完整度，提供選型推薦並串接專家審核。' },
+    { imgs: ['宣傳3-1.png', '宣傳3-2.png', '宣傳3-3.png', '宣傳3-4.png', '宣傳3-5.png'], name: 'AI 全能辦公室', article: { title: '專案結案了，經驗還在上班', href: 'insights.html#ai-office-experience' }, desc: '部門級 AI 協作平台，整合專案對話、知識庫、客戶名單與範本；可建立、審核並部署部門 Skills，將對話經驗彙整回知識庫，並透過 MCP 串接外部 AI 助理。' },
+    { imgs: ['產品_環管稽查助理.jpg'], name: '環管稽查 AI 助理', desc: '環境執法 AI 助理，以自然語言查詢指定地點周邊事業的列管狀態，結合地圖即時圈選範圍、河川測站污染程度與事業點位，協助稽查人員快速鎖定查核對象。' },
+    { imgs: ['產品_延管工程管理平台.png'], name: '自來水延管工程管理智慧化平台', desc: '串接區處作業、總處審查與水利署評比的完整流程，即時掌握全國延管案件進度、受益戶數與每戶成本，並自動標示超出成本或前置作業未完成的案件。' },
   ];
+  let galleryIdx = 0, currentProduct = -1;
+
+  function showGalleryImage() {
+    const p = productData[currentProduct];
+    const img = document.getElementById('product-detail-img');
+    img.src = p.imgs[galleryIdx];
+    img.alt = p.name + '（' + (galleryIdx + 1) + '）';
+    const multi = p.imgs.length > 1;
+    document.querySelectorAll('.product-gallery-nav').forEach(b => b.style.display = multi ? '' : 'none');
+    document.getElementById('product-gallery-count').textContent = multi ? (galleryIdx + 1) + ' / ' + p.imgs.length : '';
+  }
+  function stepGallery(d) {
+    const n = productData[currentProduct].imgs.length;
+    galleryIdx = (galleryIdx + d + n) % n;
+    showGalleryImage();
+  }
 
   function selectProduct(idx) {
     const cards = document.querySelectorAll('.product-card');
@@ -397,15 +435,19 @@
     cards.forEach((c, i) => c.classList.toggle('selected', i === idx));
     grid.classList.add('has-selection');
     const p = productData[idx];
-    document.getElementById('product-detail-img').src = p.img;
-    document.getElementById('product-detail-img').alt = p.name;
+    currentProduct = idx; galleryIdx = 0;
+    showGalleryImage();
     document.getElementById('product-detail-name').textContent = p.name;
     document.getElementById('product-detail-desc').textContent = p.desc;
+    const art = document.getElementById('product-detail-article');
+    if (p.article) { art.textContent = '相關文章：' + p.article.title + ' →'; art.href = p.article.href; art.style.display = ''; }
+    else { art.style.display = 'none'; }
     marquee.style.display = 'none';
     detail.classList.add('active');
   }
 
   function clearProductSelection() {
+    currentProduct = -1;
     document.querySelectorAll('.product-card').forEach(c => c.classList.remove('selected'));
     document.querySelector('.products-grid').classList.remove('has-selection');
     document.getElementById('products-marquee').style.display = '';

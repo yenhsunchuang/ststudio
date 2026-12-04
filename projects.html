@@ -26,7 +26,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 
@@ -38,6 +38,7 @@
     <li><a href="index.html#products">產品</a></li>
     <li><a href="projects.html" class="active">過去實績</a></li>
     <li><a href="awards.html">競賽榮譽</a></li>
+    <li><a href="insights.html">技術分享</a></li>
     <li><a href="team.html">團隊夥伴</a></li>
     <li class="nav-mobile-cta"><a href="index.html#contact" class="nav-cta-mobile">聯絡我們</a></li>
     <li class="nav-mobile-close"><a href="javascript:void(0)" onclick="toggleMenu()" class="nav-close-btn">✕ 關閉</a></li>
@@ -150,6 +151,62 @@
   </div>
 </section>
 
+<!-- PAST PRODUCTS -->
+<section id="past-products">
+  <div class="section-label">Past Products</div>
+  <h2 class="section-title">過往產品</h2>
+  <div class="past-products-grid">
+    <div class="past-product reveal">
+      <img src="跑馬燈_AICane.png" alt="智慧視覺輔助設備" onclick="openLightbox(this.src)">
+      <div class="past-product-body">
+        <div class="product-name">🦯 智慧視覺輔助設備</div>
+        <div class="product-desc">智慧輔助導航系統，結合環境感知與 AI 判斷，提供使用者安全、直觀的行動輔助體驗，實現人機無縫互動。</div>
+        <div class="product-tag">智慧輔助</div>
+      </div>
+    </div>
+    <div class="past-product reveal">
+      <img src="跑馬燈_知識網絡.png" alt="環境內隱知識分享系統" onclick="openLightbox(this.src)">
+      <div class="past-product-body">
+        <div class="product-name">🌿 環境內隱知識分享系統</div>
+        <div class="product-desc">萃取環境領域專家的隱性知識，透過 AI 結構化轉化與知識圖譜建構，實現跨組織的專業知識傳承與共享。</div>
+        <div class="product-tag">環境科技</div>
+      </div>
+    </div>
+    <div class="past-product reveal">
+      <img src="跑馬燈_AIvideo智慧教育.png" alt="AI影像智慧學習系統" onclick="openLightbox(this.src)">
+      <div class="past-product-body">
+        <div class="product-name">🎓 AI影像智慧學習系統</div>
+        <div class="product-desc">AI 驅動的企業內部教育訓練平台，透過對話式互動與影片結合，讓員工以沉浸式情境學習提升培訓效率。</div>
+        <div class="product-tag">企業培訓</div>
+      </div>
+    </div>
+    <div class="past-product reveal">
+      <img src="跑馬燈_SCADA.png" alt="跨品牌之資料整合採集系統" onclick="openLightbox(this.src)">
+      <div class="past-product-body">
+        <div class="product-name">⚙️ 跨品牌之資料整合採集系統</div>
+        <div class="product-desc">跨品牌 IoT 整合資料採集系統，透過邊緣運算整合現場資料並上傳雲端，實現即時遠端監控與預測性維護。</div>
+        <div class="product-tag">工業物聯網</div>
+      </div>
+    </div>
+    <div class="past-product reveal">
+      <img src="跑馬燈_企業數據管理系統.png" alt="企業數據決策平台" onclick="openLightbox(this.src)">
+      <div class="past-product-body">
+        <div class="product-name">📊 企業數據決策平台</div>
+        <div class="product-desc">整合企業內外部多元數據來源，結合 AI 分析與視覺化儀表板，協助管理層即時掌握關鍵指標，驅動精準決策。</div>
+        <div class="product-tag">數據智慧</div>
+      </div>
+    </div>
+    <div class="past-product reveal">
+      <img src="跑馬燈_AI智慧引導.png" alt="環境智慧專家策略研擬系統" onclick="openLightbox(this.src)">
+      <div class="past-product-body">
+        <div class="product-name">🌱 環境智慧專家策略研擬系統</div>
+        <div class="product-desc">環境領域 AI 知識管理平台，整合生成式 AI、關鍵字萃取與知識本體架構，協助政府與企業快速獲取精準決策建議。</div>
+        <div class="product-tag">知識管理</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo"><a href="index.html"><img src="橫式LOGO.png" alt="智賦工作室 ST Studio"></a></div>
@@ -157,7 +214,24 @@
   <div class="footer-copy">© 2021–2026 智賦工作室 ST Studio. All rights reserved.</div>
 </footer>
 
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
 <script>
+  function openLightbox(src) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
   // Scroll reveal
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((e, i) => {
