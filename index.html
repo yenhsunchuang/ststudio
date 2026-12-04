@@ -71,7 +71,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -122,7 +122,7 @@
       <div class="stat-label">政府合作計畫</div>
     </div>
     <div class="stat-card">
-      <div class="stat-number">5</div>
+      <div class="stat-number">9</div>
       <div class="stat-label">核心 AI 產品</div>
     </div>
     <div class="stat-card">
@@ -183,39 +183,69 @@
     客製打造專屬 AI 平台與解決方案。
   </p>
 
+    <div class="product-tabs" role="tablist">
+      <button class="product-tab active" role="tab" data-cat="enterprise" onclick="selectCategory('enterprise')">企業 AI 應用<span>5</span></button>
+      <button class="product-tab" role="tab" data-cat="gov" onclick="selectCategory('gov')">政府與環境數位治理<span>2</span></button>
+      <button class="product-tab" role="tab" data-cat="iot" onclick="selectCategory('iot')">智慧硬體與物聯網<span>2</span></button>
+    </div>
+
   <div class="products-layout">
 
     <!-- 左欄：產品卡 -->
     <div class="products-grid">
-      <div class="product-card reveal" onclick="selectProduct(0)">
+      <div class="product-card reveal" data-cat="enterprise" onclick="selectProduct(0)">
         <div class="product-icon">📚</div>
         <div class="product-name">企業專屬 AI 知識庫系統</div>
         <div class="product-desc">上傳企業文件即可自動解析建立知識庫，AI 依文件內容回答並標示引用來源、可對照原文；支援知識庫分群與權限管理，讓內部知識隨問隨答。</div>
         <div class="product-tag">知識管理</div>
       </div>
-      <div class="product-card reveal" onclick="selectProduct(1)">
-        <div class="product-icon">💼</div>
-        <div class="product-name">AI Agent CRM</div>
-        <div class="product-desc">專為業務團隊設計，貼上拜訪紀錄或 LINE 訊息即由 AI 整理重點、帶入案件欄位；自動追蹤案件進度與資料完整度，提供選型推薦並串接專家審核。</div>
-        <div class="product-tag">業務智慧</div>
-      </div>
-      <div class="product-card reveal" onclick="selectProduct(2)">
+      <div class="product-card reveal" data-cat="enterprise" onclick="selectProduct(1)">
         <div class="product-icon">🏢</div>
         <div class="product-name">AI 全能辦公室</div>
         <div class="product-desc">部門級 AI 協作平台，整合專案對話、知識庫、客戶名單與範本；可建立、審核並部署部門 Skills，將對話經驗彙整回知識庫，並透過 MCP 串接外部 AI 助理。</div>
         <div class="product-tag">AI 協作平台</div>
       </div>
-      <div class="product-card reveal" onclick="selectProduct(3)">
+      <div class="product-card reveal" data-cat="enterprise" onclick="selectProduct(2)">
+        <div class="product-icon">💼</div>
+        <div class="product-name">AI Agent CRM</div>
+        <div class="product-desc">專為業務團隊設計，貼上拜訪紀錄或 LINE 訊息即由 AI 整理重點、帶入案件欄位；自動追蹤案件進度與資料完整度，提供選型推薦並串接專家審核。</div>
+        <div class="product-tag">業務智慧</div>
+      </div>
+      <div class="product-card reveal" data-cat="enterprise" onclick="selectProduct(3)">
+        <div class="product-icon">🎓</div>
+        <div class="product-name">AI 影像智慧學習系統</div>
+        <div class="product-desc">AI 驅動的企業內部教育訓練平台，透過對話式互動與影片結合，讓員工以沉浸式情境學習提升培訓效率。</div>
+        <div class="product-tag">企業培訓</div>
+      </div>
+      <div class="product-card reveal" data-cat="enterprise" onclick="selectProduct(4)">
+        <div class="product-icon">📊</div>
+        <div class="product-name">企業數據決策平台</div>
+        <div class="product-desc">整合企業內外部多元數據來源，結合 AI 分析與視覺化儀表板，協助管理層即時掌握關鍵指標，驅動精準決策。</div>
+        <div class="product-tag">數據智慧</div>
+      </div>
+      <div class="product-card reveal" data-cat="gov" onclick="selectProduct(5)">
         <div class="product-icon">🗺️</div>
         <div class="product-name">環管稽查 AI 助理</div>
         <div class="product-desc">環境執法 AI 助理，以自然語言查詢指定地點周邊事業的列管狀態，結合地圖即時圈選範圍、河川測站污染程度與事業點位，協助稽查人員快速鎖定查核對象。</div>
         <div class="product-tag">環境執法</div>
       </div>
-      <div class="product-card reveal" onclick="selectProduct(4)">
+      <div class="product-card reveal" data-cat="gov" onclick="selectProduct(6)">
         <div class="product-icon">💧</div>
         <div class="product-name">自來水延管工程管理智慧化平台</div>
         <div class="product-desc">串接區處作業、總處審查與水利署評比的完整流程，即時掌握全國延管案件進度、受益戶數與每戶成本，並自動標示超出成本或前置作業未完成的案件。</div>
         <div class="product-tag">數位治理</div>
+      </div>
+      <div class="product-card reveal" data-cat="iot" onclick="selectProduct(7)">
+        <div class="product-icon">🦯</div>
+        <div class="product-name">智慧視覺輔助設備</div>
+        <div class="product-desc">與惠明盲校合作的主動式無障礙智慧輔具（白手杖 2.0），結合 AI 影像辨識與 Edge AI 邊緣運算，提供視障者安全、直觀的行動輔助。</div>
+        <div class="product-tag">智慧輔助</div><div class="product-tag product-badge">APICTA 銀牌</div>
+      </div>
+      <div class="product-card reveal" data-cat="iot" onclick="selectProduct(8)">
+        <div class="product-icon">⚙️</div>
+        <div class="product-name">跨品牌之資料整合採集系統</div>
+        <div class="product-desc">跨品牌 IoT 整合資料採集系統，透過邊緣運算整合現場資料並上傳雲端，實現即時遠端監控與預測性維護。</div>
+        <div class="product-tag">工業物聯網</div>
       </div>
     </div>
 
@@ -223,17 +253,25 @@
     <div class="products-right-col">
     <div class="products-marquee-wrap" id="products-marquee">
       <div class="products-marquee-track">
-        <div class="products-marquee-slide" onclick="selectProduct(0)"><div class="products-marquee-slide-label">企業專屬 AI 知識庫系統</div><img src="智賦_產品1-1.png" alt="企業專屬 AI 知識庫系統"></div>
-        <div class="products-marquee-slide" onclick="selectProduct(1)"><div class="products-marquee-slide-label">AI Agent CRM</div><img src="宣傳2-1.png" alt="AI Agent CRM"></div>
-        <div class="products-marquee-slide" onclick="selectProduct(2)"><div class="products-marquee-slide-label">AI 全能辦公室</div><img src="宣傳3-1.png" alt="AI 全能辦公室"></div>
-        <div class="products-marquee-slide" onclick="selectProduct(3)"><div class="products-marquee-slide-label">環管稽查 AI 助理</div><img src="產品_環管稽查助理.jpg" alt="環管稽查 AI 助理"></div>
-        <div class="products-marquee-slide" onclick="selectProduct(4)"><div class="products-marquee-slide-label">自來水延管工程管理智慧化平台</div><img src="產品_延管工程管理平台.png" alt="自來水延管工程管理智慧化平台"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(0)"><div class="products-marquee-slide-label">企業專屬 AI 知識庫系統</div><img src="智賦_產品1-1.png" alt="企業專屬 AI 知識庫系統"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(1)"><div class="products-marquee-slide-label">AI 全能辦公室</div><img src="宣傳3-1.png" alt="AI 全能辦公室"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(2)"><div class="products-marquee-slide-label">AI Agent CRM</div><img src="宣傳2-1.png" alt="AI Agent CRM"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(3)"><div class="products-marquee-slide-label">AI 影像智慧學習系統</div><img src="跑馬燈_AIvideo智慧教育.png" alt="AI 影像智慧學習系統"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(4)"><div class="products-marquee-slide-label">企業數據決策平台</div><img src="跑馬燈_企業數據管理系統.png" alt="企業數據決策平台"></div>
+        <div class="products-marquee-slide" data-cat="gov" onclick="selectProduct(5)"><div class="products-marquee-slide-label">環管稽查 AI 助理</div><img src="產品_環管稽查助理.jpg" alt="環管稽查 AI 助理"></div>
+        <div class="products-marquee-slide" data-cat="gov" onclick="selectProduct(6)"><div class="products-marquee-slide-label">自來水延管工程管理智慧化平台</div><img src="產品_延管工程管理平台.png" alt="自來水延管工程管理智慧化平台"></div>
+        <div class="products-marquee-slide" data-cat="iot" onclick="selectProduct(7)"><div class="products-marquee-slide-label">智慧視覺輔助設備</div><img src="跑馬燈_AICane.png" alt="智慧視覺輔助設備"></div>
+        <div class="products-marquee-slide" data-cat="iot" onclick="selectProduct(8)"><div class="products-marquee-slide-label">跨品牌之資料整合採集系統</div><img src="跑馬燈_SCADA.png" alt="跨品牌之資料整合採集系統"></div>
         <!-- 複製讓滾動無縫 -->
-        <div class="products-marquee-slide" onclick="selectProduct(0)"><div class="products-marquee-slide-label">企業專屬 AI 知識庫系統</div><img src="智賦_產品1-1.png" alt="企業專屬 AI 知識庫系統"></div>
-        <div class="products-marquee-slide" onclick="selectProduct(1)"><div class="products-marquee-slide-label">AI Agent CRM</div><img src="宣傳2-1.png" alt="AI Agent CRM"></div>
-        <div class="products-marquee-slide" onclick="selectProduct(2)"><div class="products-marquee-slide-label">AI 全能辦公室</div><img src="宣傳3-1.png" alt="AI 全能辦公室"></div>
-        <div class="products-marquee-slide" onclick="selectProduct(3)"><div class="products-marquee-slide-label">環管稽查 AI 助理</div><img src="產品_環管稽查助理.jpg" alt="環管稽查 AI 助理"></div>
-        <div class="products-marquee-slide" onclick="selectProduct(4)"><div class="products-marquee-slide-label">自來水延管工程管理智慧化平台</div><img src="產品_延管工程管理平台.png" alt="自來水延管工程管理智慧化平台"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(0)"><div class="products-marquee-slide-label">企業專屬 AI 知識庫系統</div><img src="智賦_產品1-1.png" alt="企業專屬 AI 知識庫系統"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(1)"><div class="products-marquee-slide-label">AI 全能辦公室</div><img src="宣傳3-1.png" alt="AI 全能辦公室"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(2)"><div class="products-marquee-slide-label">AI Agent CRM</div><img src="宣傳2-1.png" alt="AI Agent CRM"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(3)"><div class="products-marquee-slide-label">AI 影像智慧學習系統</div><img src="跑馬燈_AIvideo智慧教育.png" alt="AI 影像智慧學習系統"></div>
+        <div class="products-marquee-slide" data-cat="enterprise" onclick="selectProduct(4)"><div class="products-marquee-slide-label">企業數據決策平台</div><img src="跑馬燈_企業數據管理系統.png" alt="企業數據決策平台"></div>
+        <div class="products-marquee-slide" data-cat="gov" onclick="selectProduct(5)"><div class="products-marquee-slide-label">環管稽查 AI 助理</div><img src="產品_環管稽查助理.jpg" alt="環管稽查 AI 助理"></div>
+        <div class="products-marquee-slide" data-cat="gov" onclick="selectProduct(6)"><div class="products-marquee-slide-label">自來水延管工程管理智慧化平台</div><img src="產品_延管工程管理平台.png" alt="自來水延管工程管理智慧化平台"></div>
+        <div class="products-marquee-slide" data-cat="iot" onclick="selectProduct(7)"><div class="products-marquee-slide-label">智慧視覺輔助設備</div><img src="跑馬燈_AICane.png" alt="智慧視覺輔助設備"></div>
+        <div class="products-marquee-slide" data-cat="iot" onclick="selectProduct(8)"><div class="products-marquee-slide-label">跨品牌之資料整合採集系統</div><img src="跑馬燈_SCADA.png" alt="跨品牌之資料整合採集系統"></div>
       </div>
     </div>
     <div class="product-detail-panel" id="product-detail">
@@ -400,11 +438,15 @@
 
   // Product interactive selection
   const productData = [
-    { imgs: ['智賦_產品1-1.png', '智賦_產品1-2.png', '智賦_產品1-3.png'], name: '企業專屬 AI 知識庫系統', article: { title: '問一句，找到答案。點一下，查到依據。', href: 'insights.html#ai-knowledge-base' }, desc: '上傳企業文件即可自動解析建立知識庫，AI 依文件內容回答並標示引用來源、可對照原文；支援知識庫分群與權限管理，讓內部知識隨問隨答。' },
-    { imgs: ['宣傳2-1.png', '宣傳2-2.png', '宣傳2-3.png'], name: 'AI Agent CRM', article: { title: '少翻訊息，快一步跟進', href: 'insights.html#ai-agent-crm' }, desc: '專為業務團隊設計，貼上拜訪紀錄或 LINE 訊息即由 AI 整理重點、帶入案件欄位；自動追蹤案件進度與資料完整度，提供選型推薦並串接專家審核。' },
-    { imgs: ['宣傳3-1.png', '宣傳3-2.png', '宣傳3-3.png', '宣傳3-4.png', '宣傳3-5.png'], name: 'AI 全能辦公室', article: { title: '專案結案了，經驗還在上班', href: 'insights.html#ai-office-experience' }, desc: '部門級 AI 協作平台，整合專案對話、知識庫、客戶名單與範本；可建立、審核並部署部門 Skills，將對話經驗彙整回知識庫，並透過 MCP 串接外部 AI 助理。' },
-    { imgs: ['產品_環管稽查助理.jpg'], name: '環管稽查 AI 助理', desc: '環境執法 AI 助理，以自然語言查詢指定地點周邊事業的列管狀態，結合地圖即時圈選範圍、河川測站污染程度與事業點位，協助稽查人員快速鎖定查核對象。' },
-    { imgs: ['產品_延管工程管理平台.png'], name: '自來水延管工程管理智慧化平台', desc: '串接區處作業、總處審查與水利署評比的完整流程，即時掌握全國延管案件進度、受益戶數與每戶成本，並自動標示超出成本或前置作業未完成的案件。' },
+    {"cat": "enterprise", "name": "企業專屬 AI 知識庫系統", "imgs": ["智賦_產品1-1.png", "智賦_產品1-2.png", "智賦_產品1-3.png"], "desc": "上傳企業文件即可自動解析建立知識庫，AI 依文件內容回答並標示引用來源、可對照原文；支援知識庫分群與權限管理，讓內部知識隨問隨答。", "link": {"text": "相關文章：問一句，找到答案。點一下，查到依據。 →", "href": "insights.html#ai-knowledge-base"}},
+    {"cat": "enterprise", "name": "AI 全能辦公室", "imgs": ["宣傳3-1.png", "宣傳3-2.png", "宣傳3-3.png", "宣傳3-4.png", "宣傳3-5.png"], "desc": "部門級 AI 協作平台，整合專案對話、知識庫、客戶名單與範本；可建立、審核並部署部門 Skills，將對話經驗彙整回知識庫，並透過 MCP 串接外部 AI 助理。", "link": {"text": "相關文章：專案結案了，經驗還在上班 →", "href": "insights.html#ai-office-experience"}},
+    {"cat": "enterprise", "name": "AI Agent CRM", "imgs": ["宣傳2-1.png", "宣傳2-2.png", "宣傳2-3.png"], "desc": "專為業務團隊設計，貼上拜訪紀錄或 LINE 訊息即由 AI 整理重點、帶入案件欄位；自動追蹤案件進度與資料完整度，提供選型推薦並串接專家審核。", "link": {"text": "相關文章：少翻訊息，快一步跟進 →", "href": "insights.html#ai-agent-crm"}},
+    {"cat": "enterprise", "name": "AI 影像智慧學習系統", "imgs": ["跑馬燈_AIvideo智慧教育.png"], "desc": "AI 驅動的企業內部教育訓練平台，透過對話式互動與影片結合，讓員工以沉浸式情境學習提升培訓效率。"},
+    {"cat": "enterprise", "name": "企業數據決策平台", "imgs": ["跑馬燈_企業數據管理系統.png"], "desc": "整合企業內外部多元數據來源，結合 AI 分析與視覺化儀表板，協助管理層即時掌握關鍵指標，驅動精準決策。"},
+    {"cat": "gov", "name": "環管稽查 AI 助理", "imgs": ["產品_環管稽查助理.jpg"], "desc": "環境執法 AI 助理，以自然語言查詢指定地點周邊事業的列管狀態，結合地圖即時圈選範圍、河川測站污染程度與事業點位，協助稽查人員快速鎖定查核對象。"},
+    {"cat": "gov", "name": "自來水延管工程管理智慧化平台", "imgs": ["產品_延管工程管理平台.png"], "desc": "串接區處作業、總處審查與水利署評比的完整流程，即時掌握全國延管案件進度、受益戶數與每戶成本，並自動標示超出成本或前置作業未完成的案件。"},
+    {"cat": "iot", "name": "智慧視覺輔助設備", "imgs": ["跑馬燈_AICane.png"], "desc": "與惠明盲校合作的主動式無障礙智慧輔具（白手杖 2.0），結合 AI 影像辨識與 Edge AI 邊緣運算，提供視障者安全、直觀的行動輔助。", "link": {"text": "得獎紀錄：2022 APICTA R&D 類別銀牌 →", "href": "awards.html"}},
+    {"cat": "iot", "name": "跨品牌之資料整合採集系統", "imgs": ["跑馬燈_SCADA.png"], "desc": "跨品牌 IoT 整合資料採集系統，透過邊緣運算整合現場資料並上傳雲端，實現即時遠端監控與預測性維護。"},
   ];
   let galleryIdx = 0, currentProduct = -1;
 
@@ -440,10 +482,20 @@
     document.getElementById('product-detail-name').textContent = p.name;
     document.getElementById('product-detail-desc').textContent = p.desc;
     const art = document.getElementById('product-detail-article');
-    if (p.article) { art.textContent = '相關文章：' + p.article.title + ' →'; art.href = p.article.href; art.style.display = ''; }
+    if (p.link) { art.textContent = p.link.text; art.href = p.link.href; art.style.display = ''; }
     else { art.style.display = 'none'; }
     marquee.style.display = 'none';
     detail.classList.add('active');
+  }
+
+  function selectCategory(cat) {
+    clearProductSelection();
+    document.querySelectorAll('.product-tab').forEach(t => t.classList.toggle('active', t.dataset.cat === cat));
+    const cards = [...document.querySelectorAll('.product-card')];
+    cards.forEach(c => { const on = c.dataset.cat === cat; c.style.display = on ? '' : 'none'; c.classList.remove('span2'); if (on) c.classList.add('visible'); });
+    const shown = cards.filter(c => c.dataset.cat === cat);
+    if (shown.length % 2) shown[shown.length - 1].classList.add('span2');
+    document.querySelectorAll('.products-marquee-slide').forEach(sl => sl.style.display = sl.dataset.cat === cat ? '' : 'none');
   }
 
   function clearProductSelection() {
@@ -453,6 +505,8 @@
     document.getElementById('products-marquee').style.display = '';
     document.getElementById('product-detail').classList.remove('active');
   }
+
+  selectCategory('enterprise');
 
   // Scroll reveal
   const observer = new IntersectionObserver((entries) => {
